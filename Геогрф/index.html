@@ -157,6 +157,88 @@
             padding: 30px;
             background: #020617
         }
+
+        /* ====== АДАПТИВ ДЛЯ ПЛАНШЕТОВ ====== */
+@media (max-width: 992px) {
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+}
+
+
+/* ====== АДАПТИВ ДЛЯ ТЕЛЕФОНОВ ====== */
+@media (max-width: 600px) {
+
+    header {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    .btn {
+        padding: 12px 25px;
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    /* Таблица прокручивается горизонтально */
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        font-size: 0.85rem;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+    /* Галерея в 1 колонку */
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .progress div {
+        font-size: 0.8rem;
+        height: 22px;
+    }
+
+    footer {
+        font-size: 0.8rem;
+        padding: 20px;
+    }
+}
     </style>
 </head>
 
@@ -406,5 +488,6 @@
     </script>
 
 </body>
+
 
 </html>
